@@ -59,19 +59,19 @@
 <text x="538" y="208" text-anchor="start" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить пароль, выпустить токены</text>
 <polyline points="493,251 1043,251" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 1035 247 L 1043 251 L 1035 255" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="768.0" y="245" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сохранить хэш refresh token и срок сессии</text>
+<text x="768.0" y="245" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сохранить refresh-сессию и хэш токена</text>
 <polyline points="1043,285 493,285" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 501 281 L 493 285 L 501 289" fill="none" stroke="#393939" stroke-width="1.25"/>
 <text x="768.0" y="279" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сессия сохранена</text>
 <polyline points="479,319 159,319" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 167 315 L 159 319 L 167 323" fill="none" stroke="#393939" stroke-width="1.25"/>
-<text x="319.0" y="313" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · access token и Set-Cookie</text>
+<text x="319.0" y="313" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · JWT (15 мин) и Set-Cookie</text>
 <polyline points="159,375 1331,375" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 1323 371 L 1331 375 L 1323 379" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="745.0" y="369" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer access token</text>
+<text x="745.0" y="369" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer JWT</text>
 <polyline points="1331,408 493,408" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 501 404 L 493 408 L 501 412" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="912.0" y="402" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<text x="912.0" y="402" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить подпись, срок JWT и право чтения</text>
 <polyline points="493,441 799,441" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 791 437 L 799 441 L 791 445" fill="#393939" stroke="#393939" stroke-width="1.25"/>
 <text x="646.0" y="435" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить действующие права по ID</text>
@@ -92,34 +92,34 @@
 <text x="745.0" y="600" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · карточка ПВЗ</text>
 <polyline points="159,662 1331,662" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 1323 658 L 1331 662 L 1323 666" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="745.0" y="656" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · срок access token истёк</text>
+<text x="745.0" y="656" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · срок JWT истёк</text>
 <polyline points="1331,695 493,695" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 501 691 L 493 695 L 501 699" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="912.0" y="689" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<text x="912.0" y="689" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить подпись, срок JWT и право чтения</text>
 <polyline points="493,728 1331,728" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 1323 724 L 1331 728 L 1323 732" fill="none" stroke="#393939" stroke-width="1.25"/>
-<text x="912.0" y="722" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Срок access token истёк</text>
+<text x="912.0" y="722" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Срок JWT истёк</text>
 <polyline points="1331,761 159,761" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 167 757 L 159 761 L 167 765" fill="none" stroke="#393939" stroke-width="1.25"/>
 <text x="745.0" y="755" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">401 Unauthorized · token_expired</text>
 <polyline points="159,813 479,813" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 471 809 L 479 813 L 471 817" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="319.0" y="807" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">POST /auth/refresh · Cookie</text>
+<text x="319.0" y="807" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">POST /auth/refresh · Cookie: refresh_token</text>
 <polyline points="493,846 1043,846" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 1035 842 L 1043 846 L 1035 850" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="768.0" y="840" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить и атомарно заменить refresh token</text>
+<text x="768.0" y="840" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сверить и атомарно заменить хэш refresh token</text>
 <polyline points="1043,879 493,879" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 501 875 L 493 879 L 501 883" fill="none" stroke="#393939" stroke-width="1.25"/>
 <text x="768.0" y="873" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сессия подтверждена, токен заменён</text>
 <polyline points="479,912 159,912" fill="none" stroke="#393939" stroke-width="1.25" stroke-dasharray="6 4"/>
 <path d="M 167 908 L 159 912 L 167 916" fill="none" stroke="#393939" stroke-width="1.25"/>
-<text x="319.0" y="906" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · новый access и Set-Cookie</text>
+<text x="319.0" y="906" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · новый JWT и Set-Cookie</text>
 <polyline points="159,964 1331,964" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 1323 960 L 1331 964 L 1323 968" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="745.0" y="958" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer новый access token</text>
+<text x="745.0" y="958" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer новый JWT</text>
 <polyline points="1331,996 493,996" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 501 992 L 493 996 L 501 1000" fill="#393939" stroke="#393939" stroke-width="1.25"/>
-<text x="912.0" y="990" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<text x="912.0" y="990" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить подпись, срок JWT и право чтения</text>
 <polyline points="493,1028 799,1028" fill="none" stroke="#393939" stroke-width="1.25"/>
 <path d="M 791 1024 L 799 1028 L 791 1032" fill="#393939" stroke="#393939" stroke-width="1.25"/>
 <text x="646.0" y="1022" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить действующие права по ID</text>
