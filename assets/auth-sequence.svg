@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="1270" viewBox="0 0 1510 1270" role="img" aria-labelledby="title description">
+<title id="title">Вход, проверка доступа и обновление сессии</title>
+<desc id="description">Диаграмма последовательности входа в АРМ каталога ПВЗ, проверки прав и обновления токенов.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="14" y="12" width="1482" height="1244" rx="8" fill="#ffffff" stroke="#adbdca"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#182e40">
+<text x="29" y="38" font-size="18" font-weight="600">Вход, проверка доступа и обновление сессии</text>
+<path d="M 28 96 H 1482" stroke="#dbe4eb"/>
+<text x="29" y="117" font-size="12" font-weight="600" fill="#466479">Вход</text>
+<path d="M 28 370 H 1482" stroke="#dbe4eb"/>
+<text x="29" y="391" font-size="12" font-weight="600" fill="#466479">Чтение карточки</text>
+<path d="M 28 655 H 1482" stroke="#dbe4eb"/>
+<text x="29" y="676" font-size="12" font-weight="600" fill="#466479">Истечение токена</text>
+<path d="M 28 808 H 1482" stroke="#dbe4eb"/>
+<text x="29" y="829" font-size="12" font-weight="600" fill="#466479">Обновление сессии</text>
+<path d="M 28 960 H 1482" stroke="#dbe4eb"/>
+<text x="29" y="981" font-size="12" font-weight="600" fill="#466479">Повтор запроса</text>
+<path d="M 159.0 85 V 1237" stroke="#8ba1b1" stroke-dasharray="6 5"/>
+<rect x="59" y="53" width="200" height="31" rx="4" fill="#eaf2f8" stroke="#58788f"/>
+<text x="159.0" y="73" font-size="15" font-weight="600" text-anchor="middle">АРМ в браузере</text>
+<path d="M 486.0 85 V 1237" stroke="#8ba1b1" stroke-dasharray="6 5"/>
+<rect x="361" y="53" width="250" height="31" rx="4" fill="#eaf2f8" stroke="#58788f"/>
+<text x="486.0" y="73" font-size="15" font-weight="600" text-anchor="middle">Модуль управления доступом</text>
+<path d="M 806.0 85 V 1237" stroke="#8ba1b1" stroke-dasharray="6 5"/>
+<rect x="730" y="53" width="152" height="31" rx="4" fill="#eaf2f8" stroke="#58788f"/>
+<text x="806.0" y="73" font-size="15" font-weight="600" text-anchor="middle">PostgreSQL</text>
+<path d="M 1050.0 85 V 1237" stroke="#8ba1b1" stroke-dasharray="6 5"/>
+<rect x="974" y="53" width="152" height="31" rx="4" fill="#eaf2f8" stroke="#58788f"/>
+<text x="1050.0" y="73" font-size="15" font-weight="600" text-anchor="middle">Redis</text>
+<path d="M 1338.0 85 V 1237" stroke="#8ba1b1" stroke-dasharray="6 5"/>
+<rect x="1207" y="53" width="262" height="31" rx="4" fill="#eaf2f8" stroke="#58788f"/>
+<text x="1338.0" y="73" font-size="15" font-weight="600" text-anchor="middle">Модуль управления карточками</text>
+<polyline points="160,125 479,125" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 471 121 L 479 125 L 471 129" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="319.5" y="119" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">POST /auth/login (логин, пароль)</text>
+<polyline points="487,158 799,158" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 791 154 L 799 158 L 791 162" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="643.0" y="152" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Найти пользователя по логину</text>
+<polyline points="806,190 487,190" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 495 186 L 487 190 L 495 194" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="646.5" y="184" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">ID пользователя и хэш пароля</text>
+<polyline points="487,222 517,222 517,242 493,242" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 501 238 L 493 242 L 501 246" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="527" y="233" text-anchor="start" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить пароль, выпустить токены</text>
+<polyline points="487,276 1043,276" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 1035 272 L 1043 276 L 1035 280" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="765.0" y="270" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сохранить хэш refresh token и срок сессии</text>
+<polyline points="1050,310 487,310" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 495 306 L 487 310 L 495 314" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="768.5" y="304" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сессия сохранена</text>
+<polyline points="486,344 160,344" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 168 340 L 160 344 L 168 348" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="323.0" y="338" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · access token и Set-Cookie</text>
+<polyline points="160,400 1331,400" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 1323 396 L 1331 400 L 1323 404" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="745.5" y="394" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer access token</text>
+<polyline points="1338,433 493,433" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 501 429 L 493 433 L 501 437" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="915.5" y="427" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<polyline points="487,466 799,466" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 791 462 L 799 466 L 791 470" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="643.0" y="460" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить действующие права по ID</text>
+<polyline points="806,499 487,499" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 495 495 L 487 499 L 495 503" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="646.5" y="493" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Право чтения подтверждено</text>
+<polyline points="487,532 1338,532" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 1330 528 L 1338 532 L 1330 536" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="912.5" y="526" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Доступ разрешён</text>
+<polyline points="1338,565 813,565" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 821 561 L 813 565 L 821 569" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="1075.5" y="559" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Прочитать карточку по ID</text>
+<polyline points="807,598 1338,598" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 1330 594 L 1338 598 L 1330 602" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="1072.5" y="592" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Данные карточки</text>
+<polyline points="1338,631 160,631" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 168 627 L 160 631 L 168 635" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="749.0" y="625" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · карточка ПВЗ</text>
+<polyline points="160,687 1331,687" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 1323 683 L 1331 687 L 1323 691" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="745.5" y="681" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · срок access token истёк</text>
+<polyline points="1338,720 493,720" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 501 716 L 493 720 L 501 724" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="915.5" y="714" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<polyline points="487,753 1338,753" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 1330 749 L 1338 753 L 1330 757" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="912.5" y="747" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Срок access token истёк</text>
+<polyline points="1338,786 160,786" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 168 782 L 160 786 L 168 790" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="749.0" y="780" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600" fill="#983d28">401 Unauthorized · token_expired</text>
+<polyline points="160,838 479,838" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 471 834 L 479 838 L 471 842" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="319.5" y="832" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">POST /auth/refresh · Cookie</text>
+<polyline points="487,871 1043,871" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 1035 867 L 1043 871 L 1035 875" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="765.0" y="865" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить и атомарно заменить refresh token</text>
+<polyline points="1050,904 487,904" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 495 900 L 487 904 L 495 908" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="768.5" y="898" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Сессия подтверждена, токен заменён</text>
+<polyline points="486,937 160,937" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 168 933 L 160 937 L 168 941" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="323.0" y="931" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · новый access и Set-Cookie</text>
+<polyline points="160,989 1331,989" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 1323 985 L 1331 989 L 1323 993" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="745.5" y="983" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">GET /cards/{id} · Bearer новый access token</text>
+<polyline points="1338,1021 493,1021" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 501 1017 L 493 1021 L 501 1025" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="915.5" y="1015" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить access token и право чтения</text>
+<polyline points="487,1053 799,1053" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 791 1049 L 799 1053 L 791 1057" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="643.0" y="1047" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Проверить действующие права по ID</text>
+<polyline points="806,1085 487,1085" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 495 1081 L 487 1085 L 495 1089" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="646.5" y="1079" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Право чтения подтверждено</text>
+<polyline points="487,1117 1338,1117" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 1330 1113 L 1338 1117 L 1330 1121" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="912.5" y="1111" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Доступ разрешён</text>
+<polyline points="1338,1149 813,1149" fill="none" stroke="#234661" stroke-width="1.25"/>
+<path d="M 821 1145 L 813 1149 L 821 1153" fill="#234661" stroke="#234661" stroke-width="1.25"/>
+<text x="1075.5" y="1143" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Прочитать карточку по ID</text>
+<polyline points="807,1181 1338,1181" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 1330 1177 L 1338 1181 L 1330 1185" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="1072.5" y="1175" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Данные карточки</text>
+<polyline points="1338,1211 160,1211" fill="none" stroke="#536d80" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M 168 1207 L 160 1211 L 168 1215" fill="none" stroke="#536d80" stroke-width="1.25"/>
+<text x="749.0" y="1205" text-anchor="middle" font-size="13.5" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">200 OK · карточка ПВЗ</text>
+</g>
+</svg>
