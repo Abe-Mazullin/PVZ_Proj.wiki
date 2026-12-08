@@ -4,15 +4,6 @@
 
 [Открыть диаграмму в полном размере][erd]
 
-## Скрипты для DBeaver
-
-На PostgreSQL 16+ выполнить по порядку в пустой схеме проекта.
-
-1. [01_create_schema.sql](https://raw.githubusercontent.com/wiki/Abe-Mazullin/PVZ_Proj/assets/database/01_create_schema.sql) — создаёт схему `pvz_catalog`, таблицы, ограничения и индексы.
-2. [02_seed_demo.sql](https://raw.githubusercontent.com/wiki/Abe-Mazullin/PVZ_Proj/assets/database/02_seed_demo.sql) — загружает демонстрационные карточки, их историю, назначения прав и события.
-
-В словаре `NULL` означает, что столбец допускает пустое значение. `IDENTITY` обозначает номер, который PostgreSQL присваивает при вставке строки.
-
 ## Карточки и расписания
 
 ### `pvz_card` — карточка ПВЗ
@@ -186,4 +177,4 @@
 | `payload` | `jsonb` | Нет | — | Снимок карточки и графика для Kafka Value. PostgreSQL проверяет, что это JSON-объект. [Kafka — событие архивирования](https://github.com/Abe-Mazullin/PVZ_Proj/wiki/API-Kafka-%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5). |
 | `published_at` | `timestamptz` | Да | — | Момент фиксации подтверждения Kafka. Равен occurred_at или позже него. NULL оставляет запись кандидатом на отправку. |
 
-[erd]: https://raw.githubusercontent.com/wiki/Abe-Mazullin/PVZ_Proj/assets/database/postgresql-erd.png
+[erd]: https://raw.githubusercontent.com/wiki/Abe-Mazullin/PVZ_Proj/assets/database/postgresql-erd.png?v=2
